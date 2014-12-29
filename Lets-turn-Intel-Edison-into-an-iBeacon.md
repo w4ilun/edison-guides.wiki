@@ -19,6 +19,7 @@ Now lets turn on BLE (again, quoted from Fab-Lab.eu’s guide linked above):
 `src/gz all http://repo.opkg.net/edison/repo/all`
 `src/gz edison http://repo.opkg.net/edison/repo/edison`
 `src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32`
+
 _Note: “vi” is a barebones text editor which has some confusing syntax. Copy and paste (e.g. vi’s insert mode) the above three lines into the .conf file indicated and then close vi by hitting “Shift + :” (to leave Insert mode) after making the above edit and then typing “wq” and hitting enter to write the change and then quit._
 
 Now run:
