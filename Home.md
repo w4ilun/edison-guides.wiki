@@ -1,3 +1,7 @@
+**Useful Links:**
+
+* [PWM Guide by Emutex](http://www.emutexlabs.com/project/215-intel-edison-gpio-pin-multiplexing-guide)
+
 ### Seeed Sensor Kit Up and Running
 https://github.com/mashery/edison-guides/wiki/Up-and-running-with-Seeed-Sensor-Kit-and-Intel-Edison
 
