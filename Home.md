@@ -7,6 +7,7 @@
 * [Intel XDK IoT Edition](https://software.intel.com/en-us/html5/xdk-iot)
 * [Flashing Intel Edison](https://communities.intel.com/docs/DOC-23193)
 * [Download Edison Images](https://communities.intel.com/docs/DOC-23242) 
+* [Johnny-Five Edison](https://github.com/rwaldron/galileo-io/)
 
 ### Seeed Sensor Kit Up and Running
 https://github.com/mashery/edison-guides/wiki/Up-and-running-with-Seeed-Sensor-Kit-and-Intel-Edison
