@@ -9,6 +9,10 @@
 * [Download Edison Images](https://communities.intel.com/docs/DOC-23242) 
 * [Johnny-Five Edison](https://github.com/rwaldron/galileo-io/)
 
+## Where to buy components
+
+[Check out SparkFun's selection of expansion boards](https://www.sparkfun.com/products/13024)
+
 ### Seeed Sensor Kit Up and Running
 https://github.com/mashery/edison-guides/wiki/Up-and-running-with-Seeed-Sensor-Kit-and-Intel-Edison
 
