@@ -16,6 +16,9 @@ https://github.com/mashery/edison-guides/wiki/Lets-turn-Intel-Edison-into-an-iBe
 ### Tethering Edison via USB 
 https://github.com/mashery/edison-guides/wiki/Tethering-Edison-via-SSH-on-OSX---Yosemite
 
+### Bloop CLI tools for OSX
+https://www.npmjs.com/package/bloop
+
 ## Common Error Troubleshooting...
 
 ### Retry 0: Got TIMEOUT 
