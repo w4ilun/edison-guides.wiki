@@ -1,6 +1,12 @@
 **Useful Links:**
 
+* [Getting started guide](https://communities.intel.com/docs/DOC-23147)
 * [PWM Guide by Emutex](http://www.emutexlabs.com/project/215-intel-edison-gpio-pin-multiplexing-guide)
+* [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/)
+* [Edison CLI](https://github.com/AdamMagaluk/edison-cli)
+* [Intel XDK IoT Edition](https://software.intel.com/en-us/html5/xdk-iot)
+* [Flashing Intel Edison](https://communities.intel.com/docs/DOC-23193)
+* [Download Edison Images](https://communities.intel.com/docs/DOC-23242) 
 
 ### Seeed Sensor Kit Up and Running
 https://github.com/mashery/edison-guides/wiki/Up-and-running-with-Seeed-Sensor-Kit-and-Intel-Edison
