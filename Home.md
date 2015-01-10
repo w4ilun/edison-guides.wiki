@@ -9,6 +9,7 @@
 * [Download Edison Images](https://communities.intel.com/docs/DOC-23242) 
 * [Johnny-Five Edison](https://github.com/rwaldron/galileo-io/)
 * [Edison Product Brief](https://communities.intel.com/docs/DOC-23139)
+* [https://downloadcenter.intel.com/Detail_Desc.aspx?DwnldID=23171](Intel "Galileo" Arduino IDE (Needed to developer using Arduino sketches))
 
 ## Where to buy components
 
