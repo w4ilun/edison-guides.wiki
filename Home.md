@@ -11,6 +11,15 @@
 * [Edison Product Brief](https://communities.intel.com/docs/DOC-23139)
 * [Intel Arduino IDE (Needed to developer using Arduino sketches](https://communities.intel.com/docs/DOC-23242)
 
+## Configuring Edison Package Repo
+
+Follow these instructions:
+[Repo Configuration Instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
+
+To be able to install these packages:
+[Packages list for Edison](http://repo.opkg.net/edison/repo/edison/)
+[View all packages](http://repo.opkg.net/edison/repo/)
+
 ## Where to buy components
 
 [Check out SparkFun's selection of expansion boards](https://www.sparkfun.com/products/13024)
