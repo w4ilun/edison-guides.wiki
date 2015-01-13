@@ -9,6 +9,7 @@
 * [Download Edison Images](https://communities.intel.com/docs/DOC-23242) 
 * [Johnny-Five Edison](https://github.com/rwaldron/galileo-io/)
 * [Edison Product Brief](https://communities.intel.com/docs/DOC-23139)
+* [Mashery APIs for Intel Edison](https://software.intel.com/en-us/blogs/2014/10/26/mashery-apis-with-intel-edison-with-intel-xdk)
 * [Intel Arduino IDE (Needed to developer using Arduino sketches](https://communities.intel.com/docs/DOC-23242)
 
 ## Configuring Edison Package Repo
