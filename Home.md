@@ -1,8 +1,8 @@
 ## New to Edison? Start here:
 
-Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
-Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
-Step 3: Use Cylon with Sensors: [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/)
+* Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
+* Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
+* Step 3: Use Cylon with Sensors: [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/)
 
 ## Useful Links
 
