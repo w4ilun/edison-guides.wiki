@@ -58,11 +58,4 @@ https://www.npmjs.com/package/bloop
 
 ## Common Error Troubleshooting...
 
-### Retry 0: Got TIMEOUT 
-https://github.com/mashery/edison-guides/wiki/Fixing-%22Retry-0:-Got-TIMEOUT%22
-
-### NPM ENOSPC 
-https://github.com/mashery/edison-guides/wiki/Solving-NPM-ENOSPC-Errors
-
-### Could not find a PTY 
-https://github.com/mashery/edison-guides/wiki/Solving-%22Could-not-find-a-PTY%22-on-Intel-Edison
+[FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
