@@ -18,6 +18,7 @@
 * [Mashery APIs for Intel Edison](https://software.intel.com/en-us/blogs/2014/10/26/mashery-apis-with-intel-edison-with-intel-xdk)
 * [Intel Arduino IDE (Needed to developer using Arduino sketches](https://communities.intel.com/docs/DOC-23242)
 * [Control your Edison with Web Sockets](https://medium.com/@monkeytypewritr/control-your-intel-edison-in-realtime-with-websockets-f16e49b2b2c8tw-b5931d74fca5-1418768622097)
+* [FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
 
 ## Configuring Edison Package Repo
 
