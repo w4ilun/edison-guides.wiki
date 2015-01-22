@@ -2,8 +2,6 @@
 
 **Guides:**
 
-Solutions/Tutorials to common problems
-
 * [How to: Intel Edison](Frequently-Asked-Questions#z)
 
 **Popular Issues:**
