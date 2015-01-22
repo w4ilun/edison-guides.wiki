@@ -58,4 +58,4 @@ https://www.npmjs.com/package/bloop
 
 ## Common Error Troubleshooting...
 
-[FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
+[## FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
