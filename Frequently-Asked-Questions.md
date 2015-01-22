@@ -8,7 +8,7 @@ Solutions/Tutorials to common problems
 
 **Popular Issues:**
 
-* [Issue: `Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#a)
+* [Issue: `Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison)
 * [Issue: NPM ENOSPC Errors](Frequently-Asked-Questions#b)
 * [Issue: `Retry 0: Got TIMEOUT` when trying to connect using the Intel Arduino IDE](Frequently-Asked-Questions#c)
 
