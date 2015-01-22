@@ -9,6 +9,7 @@
 * [Issue: `Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison)
 * [Issue: NPM ENOSPC Errors](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison-1)
 * [Issue: `Retry 0: Got TIMEOUT` when trying to connect using the Intel Arduino IDE](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
+* [Issue: Intel Edison not appearing in Intel XDK’s list of connected devices](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
 
 ***
 
@@ -47,3 +48,7 @@ Click Tools -> Serial Port -> /dev/cu.usbmodemXXXX. There may be several, try a 
 **Note:** Don’t try to use the serial port with naming convention /dev/cu.usbmodel-XXXXXXX (8 characters and a dash).
 
 This may also help for `Retry 0: Timeout on pathname` and `Transfer Incomplete`. This error may occur if you plug in two Micro-USB cables into the Arduino breakout board. The first cable (when plugged into the middle micro-USB port) will reveal a number of ports specifically for use with Arduino. If you plug in a second cable, you will get two more which are useful for getting terminal access to Edison but will confuse Arduino IDE.
+
+## Issue: Intel Edison not appearing in Intel XDK’s list of connected devices
+
+Try restarting the XDK daemon by running `systemctl restart xdk-daemon`
