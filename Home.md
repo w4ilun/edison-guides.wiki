@@ -20,6 +20,9 @@
 * [Control your Edison with Web Sockets](https://medium.com/@monkeytypewritr/control-your-intel-edison-in-realtime-with-websockets-f16e49b2b2c8tw-b5931d74fca5-1418768622097)
 * [FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
 
+## FAQ
+
+[FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
 ## Configuring Edison Package Repo
 
 Follow these instructions:
@@ -55,7 +58,3 @@ https://github.com/mashery/edison-guides/wiki/Tethering-Edison-via-SSH-on-OSX---
 
 ### Bloop CLI tools for OSX
 https://www.npmjs.com/package/bloop
-
-## Common Error Troubleshooting...
-
-[FAQ](https://github.com/mashery/edison-guides/wiki/Frequently-Asked-Questions)
