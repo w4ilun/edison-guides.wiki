@@ -52,3 +52,18 @@ This may also help for `Retry 0: Timeout on pathname` and `Transfer Incomplete`.
 ## Issue: Intel Edison not appearing in Intel XDK’s list of connected devices
 
 Try restarting the XDK daemon by running `systemctl restart xdk-daemon`
+
+## Issue: Unable to deploy code using with the Arduino IDE in Windows
+
+* Be sure to select the Virtial COM Port and **NOT** the standard COM Port in the port dropdown
+* If you are using a 12V adapter to power your board, be sure that your micro-USB cable is connected to **middle** USB port
+* You can follow this [step-by-step tutorial](https://www.youtube.com/watch?v=lDKM7UKUL5A) for proper setup
+
+## Issue: `configure_edison --setup` does not work or results in errors
+
+Be sure that you have flashed the Intel Edison with the lastest image. A how-to guide can be found [here](https://communities.intel.com/docs/DOC-23193)
+
+## Issue: My Intel Edison isn't showing up in the Intel XDK as an option
+
+* Check to make sure that both the Intel Edison and your computer are on the same Wi-Fi network
+* If you have recently powered down your Intel Edison or flashed it with a new image, run `configure_edison --wifi` again to check that its Wi-Fi is connected
