@@ -9,7 +9,7 @@
 * [Issue: `Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison)
 * [Issue: NPM ENOSPC Errors](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison-1)
 * [Issue: `Retry 0: Got TIMEOUT` when trying to connect using the Intel Arduino IDE](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
-* [Issue: Intel Edison not appearing in Intel XDK’s list of connected devices](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
+* [Issue: Intel Edison not appearing in Intel XDK’s list of connected devices](Frequently-Asked-Questions#issue-intel-edison-not-appearing-in-intel-xdks-list-of-connected-devices)
 
 ***
 
