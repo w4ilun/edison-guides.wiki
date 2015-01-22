@@ -10,6 +10,9 @@
 * [Issue: NPM ENOSPC Errors](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison-1)
 * [Issue: `Retry 0: Got TIMEOUT` when trying to connect using the Intel Arduino IDE](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
 * [Issue: Intel Edison not appearing in Intel XDK’s list of connected devices](Frequently-Asked-Questions#issue-intel-edison-not-appearing-in-intel-xdks-list-of-connected-devices)
+* [Issue: Unable to deploy code using with the Arduino IDE in Windows](Frequently-Asked-Questions#issue-unable-to-deploy-code-using-with-the-arduino-ide-in-windows)
+* [Issue: `configure_edison --setup` does not work or results in errors](Frequently-Asked-Questions#issue-configure_edison---setup-does-not-work-or-results-in-errors)
+* [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
 
 ***
 
@@ -27,7 +30,7 @@ If none of that works, try accessing your Intel Edison over the local network or
 
 I have created a free open source library called Bloop which can automatically clear dead screen sessions and help you initiate ssh, scp and screen interactions with your Edison. [Bloop](https://www.npmjs.com/package/bloop).
 
-## Issue: `Could not find a PTY` on the Intel Edison
+## Issue: NPM ENOSPC Errors on the Intel Edison
 
 ![](http://i0.wp.com/rexstjohn.com/wp-content/uploads/2014/11/Unknown.png)
 
