@@ -8,16 +8,17 @@ You may also have an Edison module with a Sparkfun Block or other breakout board
 
 **Notes**
 
-Edison ships with a Linux distribution built with [Yocto](https://www.yoctoproject.org/) installed, but that image has updated multiple times since initial release. Be sure and check your firmware version, as suggested in Step 1 below.
+Edison ships with a Linux distribution built with [Yocto](https://www.yoctoproject.org/) installed, but that image has updated multiple times since initial release. Be sure and check your firmware version, as suggested in Step 1 below, for the latest fixes and features.
 
-Edison includes Intel-supported development environments for Node.js (the IoT XDK) and Arduino. Depending on your hardware configuration and needs, you may want to investigate both of these. The development tools are available for Linux, Windows, and MacOS hosts and require connection to Edison via USB or WiFi.
+Edison includes downloadable Intel-supported development environments for Node.js (the IoT XDK) and Arduino. Depending on your hardware configuration and needs, you may want to investigate both of these. The development tools are available for Linux, Windows, and MacOS hosts and require connection to Edison via USB or WiFi.
 
 Edison is capable of running alternate operating systems and distributions. One such example is [Ubilinux](http://www.emutexlabs.com/ubilinux), based on Debian Stable. 
 
 You may have a Grove Starter Kit from Seeed Studios, or you may have other sensors or shields, or other application ideas, a growing collection of links and useful information will be collected here to help with all of these... 
 
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
-* Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
+* Step 2a: Download Intel Arduino IDE: [Intel Edison Software](https://www-ssl.intel.com/content/www/us/en/do-it-yourself/downloads-and-documentation.html#edisonsoftware)
+* Step 2b: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
 * Step 3: Use Cylon with Sensors: [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/)
 
 ## Useful Links
@@ -45,7 +46,7 @@ Follow these instructions:
 [Repo Configuration Instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
 
 To be able to install these packages:
-[Packages list precompliled for Edison](http://repo.opkg.net/edison/repo/)
+[Precompiled packages list for Edison](http://repo.opkg.net/edison/repo/)
 
 ## Where to buy components
 
