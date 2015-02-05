@@ -1,5 +1,9 @@
 The purpose of this guide is to provide a working Intel XDK IoT Edition project with snippets to help you use 8 of the useful sensors which are packaged by default in the Seeed Studios IoT DevKit.
 
+### Index
+
+* [Sensor: `Blink LED Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#blink-sketch)
+
 ### Getting Started
 1. Plug in and flash your Intel Edison
 2. Make sure both your Intel Edison and computer running Intel XDK IoT Edition are on the same network
