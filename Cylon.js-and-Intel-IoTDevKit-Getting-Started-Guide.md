@@ -82,10 +82,10 @@ Plug the button (either the touch or black tipped button) into pin 4. Modify the
 
 ### Servo
 
-![](http://rexstjohn.com/wp-content/uploads/2015/02/buttonblack.jpg)
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/servomovie.gif)
 
-![](http://rexstjohn.com/wp-content/uploads/2015/02/buttontouch.jpg)
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/servosetup.JPG)
 
-![](http://rexstjohn.com/wp-content/uploads/2015/02/touchrelease.png)
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/servoangle.png)
 
 Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `package.json` to the file `servo.js`
