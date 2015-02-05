@@ -10,6 +10,54 @@ The purpose of this guide is to provide a working Intel XDK IoT Edition project 
 7. Open settings and ensure that NPM install is run automatically on your Intel Edison
 8. Run "build," then run "start" to begin the blink sketch
 
+### Running The Examples
+
+
+
+Before running each example with Intel IoT XDK Edition, you must modify the "package.json" file to set the target script. The default is "blink.js." 
+
 ### Blink Sketch
 
+![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1289.jpg)
 
+Take out the LED sensor and plug in an LED, make sure the "long" wire goes in the outer slot marked "+."
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1288.jpg)
+
+Plug the LED sensor into "pin 4." Change the "blink.js" script from pin 13 to pin 4 then upload and run to make the LED blink.
+
+### Light Sensor Sketch
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1292.jpg)
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/Screen-Shot-2015-02-04-at-4.56.30-PM.png)
+
+Plug the light sensor into Analog slot 0. Modify the package.json to make the target file "light.js." 
+
+### Sound Sensor Sketch
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/sound.jpg)
+
+Plug the sound sensor into Analog slot 0. Modify the package.json to make the target file "sound.js." 
+
+# Buzzer
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/buzzer.jpg)
+
+Plug the Buzzer into pin 4. Modify the package.json to make the target file "buzzer.js." 
+
+### Rotating Angle Sensor
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/rotator.jpg)
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/rotary.png)
+
+Plug the rotary sensor into Analog slot 0. Modify the package.json to make the target file "rotary.js." 
+
+### Temperature Sensor
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1294.jpg)
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/temp.png)
+
+Plug the temperature sensor into Analog slot 0. Modify the package.json to make the target file "temperature.js." 
