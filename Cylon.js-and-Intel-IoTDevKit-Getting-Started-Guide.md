@@ -93,3 +93,11 @@ Plug the button (either the touch or black tipped button) into pin 4. Modify the
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/servoangle.png)
 
 Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `package.json` to the file `servo.js`
+
+### Relay
+
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/relaysetup.JPG)
+
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/relaystate.png)
+
+Plug the Relay into Pin 4 (D4) on the shield. Remember to change the target in `package.json` to the file `relay.js`
