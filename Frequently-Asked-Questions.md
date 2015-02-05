@@ -14,7 +14,7 @@
 * [Issue: `configure_edison --setup` does not work or results in errors](Frequently-Asked-Questions#issue-configure_edison---setup-does-not-work-or-results-in-errors)
 * [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
 * [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#issue-partition-failed-couldnt-unmount-disk)
-* [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#failed-to-initialise-arduino-board-tristate)
+* [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#issue-failed-to-initialise-arduino-board-tristate)
 
 ***
 
