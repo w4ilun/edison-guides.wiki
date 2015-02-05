@@ -61,7 +61,7 @@ Plug the sound sensor into Analog slot 0. Modify the package.json to make the ta
 
 Plug the Buzzer into pin 4. Modify the package.json to make the target file "buzzer.js." 
 
-### Rotating Angle Sensor
+### Rotary Angle Sensor
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/rotator.jpg)
 
