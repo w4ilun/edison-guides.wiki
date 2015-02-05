@@ -39,6 +39,8 @@ Take out the LED sensor and plug in an LED, make sure the "long" wire goes in th
 
 Plug the LED sensor into "pin 4." Change the "blink.js" script from pin 13 to pin 4 then upload and run to make the LED blink.
 
+You can view the source code here: [blink.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/blink.js)
+
 ### Light Sensor Sketch
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1292.jpg)
