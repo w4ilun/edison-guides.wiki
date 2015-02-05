@@ -74,4 +74,6 @@ Plug the LCD sensor into the I2C slot shown in the image. Modify the package.jso
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/buttontouch.jpg)
 
+![](http://rexstjohn.com/wp-content/uploads/2015/02/touchrelease.png)
+
 Plug the button (either the touch or black tipped button) into pin 4. Modify the package.json to make the target file "button.js."
