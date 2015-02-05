@@ -88,4 +88,4 @@ Plug the button (either the touch or black tipped button) into pin 4. Modify the
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/touchrelease.png)
 
-Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `package.json' to the file `servo.js`
+Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `package.json` to the file `servo.js`
