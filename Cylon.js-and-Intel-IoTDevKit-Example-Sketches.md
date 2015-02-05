@@ -2,16 +2,16 @@ The purpose of this guide is to provide a working Intel XDK IoT Edition project 
 
 ### Index
 
-* [Sensor: Blink LED Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#blink-sketch)
-* [Sensor: Light Sensor Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#light-sensor-sketch)
-* [Sensor: Sound Sensor Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#sound-sensor-sketch)
-* [Sensor: Buzzer Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#buzzer)
-* [Sensor: Rotary Angle Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#rotary-angle-sensor)
-* [Sensor: Temperature Sensor Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#temperature-sensor)
-* [Sensor: LCD Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#lcd)
-* [Sensor: Button(s) Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#buttons)
-* [Sensor: Servo Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#servo)
-* [Sensor: Relay Example](Cylon.js-and-Intel-IoTDevKit-Getting-Started-Guide#relay)
+* [Sensor: Blink LED Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#blink-sketch)
+* [Sensor: Light Sensor Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#light-sensor-sketch)
+* [Sensor: Sound Sensor Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#sound-sensor-sketch)
+* [Sensor: Buzzer Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#buzzer)
+* [Sensor: Rotary Angle Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#rotary-angle-sensor)
+* [Sensor: Temperature Sensor Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#temperature-sensor)
+* [Sensor: LCD Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#lcd)
+* [Sensor: Button(s) Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#buttons)
+* [Sensor: Servo Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#servo)
+* [Sensor: Relay Example](Cylon.js-and-Intel-IoTDevKit-Example-Sketches#relay)
 
 ### Getting Started
 1. Plug in and flash your Intel Edison
