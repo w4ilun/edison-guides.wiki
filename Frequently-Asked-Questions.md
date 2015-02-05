@@ -13,7 +13,7 @@
 * [Issue: Unable to deploy code using with the Arduino IDE in Windows](Frequently-Asked-Questions#issue-unable-to-deploy-code-using-with-the-arduino-ide-in-windows)
 * [Issue: `configure_edison --setup` does not work or results in errors](Frequently-Asked-Questions#issue-configure_edison---setup-does-not-work-or-results-in-errors)
 * [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
-* [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#partition-failed-couldnt-unmount-disk)
+* [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#issue-partition-failed-couldnt-unmount-disk)
 
 ***
 
