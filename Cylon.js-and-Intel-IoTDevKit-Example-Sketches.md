@@ -39,7 +39,7 @@ Take out the LED sensor and plug in an LED, make sure the "long" wire goes in th
 
 Plug the LED sensor into "pin 4." Change the "blink.js" script from pin 13 to pin 4 then upload and run to make the LED blink.
 
-* You can view the source code here: [blink.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/blink.js)
+You can view the source code here: [blink.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/blink.js)
 
 ### Light Sensor Sketch
 
@@ -49,6 +49,8 @@ Plug the LED sensor into "pin 4." Change the "blink.js" script from pin 13 to pi
 
 Plug the light sensor into Analog slot 0. Modify the package.json to make the target file "light.js." 
 
+You can view the source code here: [light.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/light.js)
+
 ### Sound Sensor Sketch
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/sound.jpg)
@@ -57,11 +59,15 @@ Plug the light sensor into Analog slot 0. Modify the package.json to make the ta
 
 Plug the sound sensor into Analog slot 0. Modify the package.json to make the target file "sound.js." 
 
+You can view the source code here: [sound.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/sound.js)
+
 # Buzzer
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/buzzer.jpg)
 
 Plug the Buzzer into pin 4. Modify the package.json to make the target file "buzzer.js." 
+
+You can view the source code here: [buzzer.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/buzzer.js)
 
 ### Rotary Angle Sensor
 
@@ -71,6 +77,8 @@ Plug the Buzzer into pin 4. Modify the package.json to make the target file "buz
 
 Plug the rotary sensor into Analog slot 0. Modify the package.json to make the target file "rotary.js." 
 
+You can view the source code here: [rotary.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/rotary.js)
+
 ### Temperature Sensor
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/IMG_1294.jpg)
@@ -79,11 +87,15 @@ Plug the rotary sensor into Analog slot 0. Modify the package.json to make the t
 
 Plug the temperature sensor into Analog slot 0. Modify the package.json to make the target file "temperature.js."
 
+You can view the source code here: [temperature.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/temperature.js)
+
 ### LCD 
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/LCD.jpg)
 
 Plug the LCD sensor into the I2C slot shown in the image. Modify the package.json to make the target file "lcd-screen.js."
+
+You can view the source code here: [lcd-screen.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/lcd-screen.js)
 
 ### Buttons
 
@@ -95,6 +107,8 @@ Plug the LCD sensor into the I2C slot shown in the image. Modify the package.jso
 
 Plug the button (either the touch or black tipped button) into pin 4. Modify the package.json to make the target file "button.js."
 
+You can view the source code here: [button.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/button.js)
+
 ### Servo
 
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/servomovie.gif)
@@ -105,6 +119,8 @@ Plug the button (either the touch or black tipped button) into pin 4. Modify the
 
 Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `package.json` to the file `servo.js`
 
+You can view the source code here: [servo.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/servo.js)
+
 ### Relay
 
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/relaysetup.JPG)
@@ -112,3 +128,5 @@ Plug the Servo into Pin 3 (D3) on the shield. Remember to change the target in `
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/relaystate.png)
 
 Plug the Relay into Pin 4 (D4) on the shield. Remember to change the target in `package.json` to the file `relay.js`
+
+You can view the source code here: [relay.js](https://github.com/mashery/edison-guides/blob/master/recipies/Cylon-JS%20Sensor%20Examples/relay.js)
