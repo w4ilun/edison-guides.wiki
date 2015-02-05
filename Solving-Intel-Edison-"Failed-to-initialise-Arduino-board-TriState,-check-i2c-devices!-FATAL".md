@@ -4,6 +4,9 @@ Run the following commands:
 
 `echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf;`
 
-`opkg update;`
+`opkg update`
 
-`opkg install libmraa0;`
+`opkg install libmraa0`
+
+`opkg upgrade`
+
