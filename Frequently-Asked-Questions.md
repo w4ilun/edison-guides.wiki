@@ -14,6 +14,7 @@
 * [Issue: `configure_edison --setup` does not work or results in errors](Frequently-Asked-Questions#issue-configure_edison---setup-does-not-work-or-results-in-errors)
 * [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
 * [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#issue-partition-failed-couldnt-unmount-disk)
+* [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#failed-to-initialise-arduino-board-tristate)
 
 ***
 
@@ -77,3 +78,14 @@ Be sure that you have flashed the Intel Edison with the lastest image. A how-to 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/errr-1024x904.png)
 
 The getting started instructions for Intel Edison instruct you to open a terminal and delete the contents of /Volumes/Edison. Unfortunately, if you leave the terminal window open while attempting to partition your Edison ,you will see this error. The solution is simple: Close the terminal before trying to partition the disk!
+
+## Issue: Failed to initialise Arduino board TriState
+
+If you are getting "Intel Edison Failed to initialise Arduino board TriState, check i2c devices! FATAL," your copy of libMRAA is out of date or simply not installed.
+
+Run the following commands:
+
+echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf;
+opkg update
+opkg install libmraa0
+opkg upgrade
