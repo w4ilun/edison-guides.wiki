@@ -13,6 +13,7 @@
 * [Issue: Unable to deploy code using with the Arduino IDE in Windows](Frequently-Asked-Questions#issue-unable-to-deploy-code-using-with-the-arduino-ide-in-windows)
 * [Issue: `configure_edison --setup` does not work or results in errors](Frequently-Asked-Questions#issue-configure_edison---setup-does-not-work-or-results-in-errors)
 * [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
+* [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#partition-failed-couldnt-unmount-disk)
 
 ***
 
@@ -70,3 +71,9 @@ Be sure that you have flashed the Intel Edison with the lastest image. A how-to 
 
 * Check to make sure that both the Intel Edison and your computer are on the same Wi-Fi network
 * If you have recently powered down your Intel Edison or flashed it with a new image, run `configure_edison --wifi` again to check that its Wi-Fi is connected
+
+## Issue: Partition Failed Couldn’t unmount disk
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/errr-1024x904.png)
+
+The getting started instructions for Intel Edison instruct you to open a terminal and delete the contents of /Volumes/Edison. Unfortunately, if you leave the terminal window open while attempting to partition your Edison ,you will see this error. The solution is simple: Close the terminal before trying to partition the disk!
