@@ -12,8 +12,6 @@ The purpose of this guide is to provide a working Intel XDK IoT Edition project 
 
 ### Running The Examples
 
-
-
 Before running each example with Intel IoT XDK Edition, you must modify the "package.json" file to set the target script. The default is "blink.js." 
 
 ### Blink Sketch
@@ -60,4 +58,19 @@ Plug the rotary sensor into Analog slot 0. Modify the package.json to make the t
 
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/temp.png)
 
-Plug the temperature sensor into Analog slot 0. Modify the package.json to make the target file "temperature.js." 
+Plug the temperature sensor into Analog slot 0. Modify the package.json to make the target file "temperature.js."
+
+### LCD 
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/LCD.jpg)
+
+Plug the LCD sensor into the I2C slot shown in the image. Modify the package.json to make the target file "lcd-screen.js."
+
+### Buttons
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/buttonblack.jpg)
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/buttontouch.jpg)
+
+Plug the button (either the touch or black tipped button) into pin 4. Modify the package.json to make the target file "button.js."
+
