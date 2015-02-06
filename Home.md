@@ -1,8 +1,10 @@
-## New to Edison? Start here:
+## Quick Start For Hackathons:
 
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
-* Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
+* Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK) (You will need to register an account)
 * Step 3: Clone [this repo containing](https://github.com/mashery/edison-guides/tree/master/recipies/Cylon-JS%20Sensor%20Examples) the Intel XDK sample project with [Cylon.js examples for every sensor.](https://github.com/mashery/edison-guides/wiki/Cylon.js-and-Intel-IoTDevKit-Example-Sketches)
+
+_Note: Make sure that both your development computer and your Intel Edison make use of the same provided Wi-Fi access point or they will not find each other. _
 
 ## Useful Links
 
