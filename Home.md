@@ -3,7 +3,9 @@
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
 * Step 2a: Download Intel Arduino IDE: [Intel Edison Software](https://www-ssl.intel.com/content/www/us/en/do-it-yourself/downloads-and-documentation.html#edisonsoftware)
 * Step 2b: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
-* Step 3: Use Cylon with Sensors: [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/)
+* Step 3: Use Cylon with Sensors: [Cylon.js with Seeed Sensor Kit Tutorial](http://cylonjs.com/documentation/tutorials/dreamforce-2014/). 
+
+**We have provided documentation and code snippets using Cylon.js for every [https://github.com/mashery/edison-guides/wiki/Cylon.js-and-Intel-IoTDevKit-Example-Sketches](sensor in the Seeed Sensor Kit)**
 
 ## Useful Links
 
