@@ -1,9 +1,8 @@
 ## New to Edison? Start here:
 
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
-* Step 2a: Download Intel Arduino IDE: [Intel Edison Software](https://www-ssl.intel.com/content/www/us/en/do-it-yourself/downloads-and-documentation.html#edisonsoftware)
-* Step 2b: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
-* Step 3: Clone this repo containing the Intel XDK sample project with [Cylon.js examples for every sensor.](https://github.com/mashery/edison-guides/wiki/Cylon.js-and-Intel-IoTDevKit-Example-Sketches)
+* Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK)
+* Step 3: Clone [this repo containing](https://github.com/mashery/edison-guides/tree/master/recipies/Cylon-JS%20Sensor%20Examples) the Intel XDK sample project with [Cylon.js examples for every sensor.](https://github.com/mashery/edison-guides/wiki/Cylon.js-and-Intel-IoTDevKit-Example-Sketches)
 
 ## Useful Links
 
