@@ -1,10 +1,11 @@
 # NOTICE
 ## It is absolute necessary to update libmraa before running the Cylon.js examples
 
-`echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf
-opkg update
-opkg install libmraa0
-opkg upgrade`
+`
+* echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf
+* opkg update
+* opkg install libmraa0
+* opkg upgrade`
 
 The purpose of this guide is to provide a working Intel XDK IoT Edition project with snippets to help you use 10 of the useful sensors which are packaged by default in the Seeed Studios IoT DevKit.
 
