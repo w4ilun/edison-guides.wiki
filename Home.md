@@ -69,5 +69,8 @@ https://github.com/mashery/edison-guides/wiki/Lets-turn-Intel-Edison-into-an-iBe
 ### Tethering Edison via USB 
 https://github.com/mashery/edison-guides/wiki/Tethering-Edison-via-SSH-on-OSX---Yosemite
 
+### Serial to USB
+http://www.ftdichip.com/Drivers/VCP.htm
+
 ### Bloop CLI tools for OSX
 https://www.npmjs.com/package/bloop
