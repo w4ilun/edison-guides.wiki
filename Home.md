@@ -1,5 +1,7 @@
 ## Quick Start For Hackathons:
 
+We have had some issues with the Intel Edison image ending in "_15" relating to a "ERRCONNREFUSED" being thrown by Intel XDK. The [workaround is to use the firmware from this link.](https://drive.google.com/folderview?id=0B6gHgawzKtxCM29zOHdSckh4em8&usp=sharing&tid=0B6gHgawzKtxCV2M3THJvaTFQek0)
+
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
 * Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK) (You will need to register an account)
 * Step 2a: Follow these instructions [to get Edison online.](https://communities.intel.com/docs/DOC-23147)
