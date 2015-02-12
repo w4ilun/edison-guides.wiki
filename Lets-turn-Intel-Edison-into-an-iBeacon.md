@@ -12,25 +12,34 @@ Assuming you have a current Intel Edison (this guide may be subject to change if
 * Open terminal and type: “screen /dev/cu.(TAB to autocomplete your Edison port name) 115200 -L” as per the Intel guides
 Now lets turn on BLE (again, quoted from Fab-Lab.eu’s guide linked above):
 
-`rfkill unblock bluetooth`
-`hciconfig hci0 up`
+``` bash
+rfkill unblock bluetooth
+src/gz edison http://repo.opkg.net/edison/repo/edisonhciconfig hci0 up
+```
 
-`vi /etc/opkg/base-feeds.conf (insert only following lines)`
-`src/gz all http://repo.opkg.net/edison/repo/all`
-`src/gz edison http://repo.opkg.net/edison/repo/edison`
-`src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32`
+``` bash
+vi /etc/opkg/base-feeds.conf 
+src/gz all http://repo.opkg.net/edison/repo/all
+src/gz edison http://repo.opkg.net/edison/repo/edison
+src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32
+```
 
 _Note: “vi” is a barebones text editor which has some confusing syntax. Copy and paste (e.g. vi’s insert mode) the above three lines into the .conf file indicated and then close vi by hitting “Shift + :” (to leave Insert mode) after making the above edit and then typing “wq” and hitting enter to write the change and then quit._
 
 Now run:
 
-`opkg update`
-`opkg install bluez5-dev`
+``` bash
+opkg update
+opkg install bluez5-dev
+```
+
 Next, we will install Bleno and Noble, useful Node.js utilities for doing fun stuff with BLE and Javascript:
 
-`npm install -g async`
-`npm install noble`
-`npm install bleno`
+``` bash
+npm install -g async
+npm install noble
+npm install bleno
+```
 Once this is done, you should be able to turn Edison into an iBeacon.
 
 ## Step 2: Set our iBeacon UUID
