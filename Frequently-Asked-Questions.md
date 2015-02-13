@@ -15,6 +15,7 @@
 * [Issue: My Intel Edison isn't showing up in the Intel XDK as an option](Frequently-Asked-Questions#issue-my-intel-edison-isnt-showing-up-in-the-intel-xdk-as-an-option)
 * [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#issue-partition-failed-couldnt-unmount-disk)
 * [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#issue-failed-to-initialise-arduino-board-tristate)
+* [Issue: ERRCONNREFUSED with Intel XDK](Frequently-Asked-Questions#issue-errconnrefused-with-intel-xdk)
 
 ***
 
@@ -90,3 +91,8 @@ Run the following commands:
 * opkg install libmraa0
 * opkg upgrade
 
+## Issue: ERRCONNREFUSED with Intel XDK
+
+![](http://rexstjohn.com/wp-content/uploads/2015/02/err.png)
+
+If you get ERRCONNREFUSED on Intel XDK when trying to use Intel Edison, make sure to check the box in the above dialog.
