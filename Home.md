@@ -29,6 +29,7 @@ _Note: Make sure that both your development computer and your Intel Edison make 
 * [Johnny-Five Edison](https://github.com/rwaldron/galileo-io/)
 * [Mashery APIs for Intel Edison](https://software.intel.com/en-us/blogs/2014/10/26/mashery-apis-with-intel-edison-with-intel-xdk)
 * [Control your Edison with Web Sockets](https://medium.com/@monkeytypewritr/control-your-intel-edison-in-realtime-with-websockets-f16e49b2b2c8tw-b5931d74fca5-1418768622097)
+* [Intel Edison + Octoblu](https://www.hackster.io/virgilvox/intel-edison-octoblu)
 
 ## FAQ
 
