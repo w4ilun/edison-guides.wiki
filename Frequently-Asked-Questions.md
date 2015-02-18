@@ -6,7 +6,7 @@
 
 **Popular Issues:**
 
-* [Issue: `Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison)
+* [Issue: Could not find a PTY` on the Intel Edison](Frequently-Asked-Questions#issue-could-not-find-a-pty-on-the-intel-edison)
 * [Issue: NPM ENOSPC Errors](Frequently-Asked-Questions#issue-npm-enospc-errors-on-the-intel-edison)
 * [Issue: `Retry 0: Got TIMEOUT` when trying to connect using the Intel Arduino IDE](Frequently-Asked-Questions#issue-retry-0-got-timeout-when-trying-to-connect-using-the-intel-arduino-ide)
 * [Issue: Intel Edison not appearing in Intel XDK’s list of connected devices](Frequently-Asked-Questions#issue-intel-edison-not-appearing-in-intel-xdks-list-of-connected-devices)
@@ -16,10 +16,11 @@
 * [Issue: Partition Failed Couldn’t unmount disk](Frequently-Asked-Questions#issue-partition-failed-couldnt-unmount-disk)
 * [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#issue-failed-to-initialise-arduino-board-tristate)
 * [Issue: ERRCONNREFUSED with Intel XDK](Frequently-Asked-Questions#issue-errconnrefused-with-intel-xdk)
+* [Issue: LCD not working](Frequently-Asked-Questions#issue-lcd-not-working-properly)
 
 ***
 
-## Issue: `Could not find a PTY` on the Intel Edison
+## Issue: Could not find a PTY` on the Intel Edison
 
 If you are getting error `Sorry, could not find a PTY` when attempting to `screen` into Intel Edison, try the following:
 
@@ -96,3 +97,7 @@ Run the following commands:
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/err.png)
 
 If you get ERRCONNREFUSED on Intel XDK when trying to use Intel Edison, make sure to check the box in the above dialog.
+
+## Issue: LCD not working properly
+
+If you are using a LCD with the Grove Sensor Kit, make sure that the voltage setting on the shield is set to 5V
