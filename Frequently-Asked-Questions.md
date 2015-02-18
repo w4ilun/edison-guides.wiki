@@ -102,4 +102,4 @@ If you get ERRCONNREFUSED on Intel XDK when trying to use Intel Edison, make sur
 
 If you are using a LCD with the Grove Sensor Kit, make sure that the voltage setting on the shield is set to 5V
 
-![](http://rexstjohn.com/wp-content/uploads/2015/02/err.png)
+![](https://raw.githubusercontent.com/wiki/mashery/edison-guides.wiki/images/baseshield.jpg)
