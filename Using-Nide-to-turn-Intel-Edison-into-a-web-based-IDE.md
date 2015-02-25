@@ -16,7 +16,9 @@ _Note: You must append the "-b" option. Nide's default behavior is to open a web
 
 Next, you will see something like this:
 
-`Nide running at http://localhost:8123`
+``` bash
+Nide running at http://localhost:8123
+```
 Assuming your PC is on the same network as your Intel Edison, you should be able to navigate to the IP address of your Edison (which must be online for this to work) and append the port (in the above example, 8123) to see the Nide editor.
 
 _Note: If you are unsure of your Intel Edison's local IP address, run "$ifconfig" in your Edison's terminal and look for the IP address associated with "eth0."_
