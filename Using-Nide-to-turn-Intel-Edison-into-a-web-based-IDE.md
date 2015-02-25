@@ -1,5 +1,5 @@
 ![](http://rexstjohn.com/wp-content/uploads/2015/02/Screen-Shot-2015-02-24-at-10.37.10-PM.png)
-I have been thinking for some time it would be fantastic to be able to edit code files directly on Intel Edison via a web browser over the local network. Fortunately, I discovered a powerful and elegant Node.js based web IDE called Nide which makes this workflow completely possible and easy to set up!
+I have been thinking for some time it would be fantastic to be able to edit code files directly on Intel Edison via a web browser over the local network. Fortunately, I discovered a powerful and elegant Node.js based web IDE called [Nide](http://coreh.github.io/nide/) which makes this workflow completely possible and easy to set up!
 
 ## Installing and using Nide on Intel Edison
 
