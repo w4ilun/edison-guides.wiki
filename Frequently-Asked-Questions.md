@@ -114,7 +114,7 @@ Please refer to: [Installing Git on Intel Edison](https://github.com/mashery/edi
 
 Run on the Intel Edison:
 
-> $ opkg install opkg install libusb-1.0-dev
+> $ opkg install libusb-1.0-dev
 
 Note: If you get the error `Unknown package 'libusb-1.0-dev'`, add this repo to the feeds (`vi /etc/opkg/base-feeds.conf`)
 
