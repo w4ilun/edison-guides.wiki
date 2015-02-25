@@ -3,11 +3,9 @@ I have been thinking for some time it would be fantastic to be able to edit code
 
 ## Installing and using Nide on Intel Edison
 
-First, open a terminal to your Edison and install the Nide using NPM:
-
-`$ npm install -g nide`
-and then, in the directory where your code is located, call:
-
+First, open a terminal to your Edison and install Nide using NPM:
+``` bash$ npm install -g nide```
+Then, in the directory where your code is located, call:
 ``` bash
 $ nide init
 $ nide -b
