@@ -8,8 +8,9 @@ First, open a terminal to your Edison and install the Nide using NPM:
 `$ npm install -g nide`
 and then, in the directory where your code is located, call:
 
-`$ nide init`
-`$ nide -b`
+``` bash
+$ nide init
+$ nide -b`
 Note: You must append the "-b" option. Nide's default behavior is to open a web browser in place (which Edison doesn't have), resulting in errors. Adding the "-b" flag indicates you want to run Nide without a browser.
 
 Next, you will see something like this:
