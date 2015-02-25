@@ -108,3 +108,19 @@ If you are using a LCD with the Grove Sensor Kit, make sure that the voltage set
 ## Issue: How to install git
 
 Please refer to: [Installing Git on Intel Edison](https://github.com/mashery/edison-guides/wiki/Installing-Git-on-Intel-Edison)
+
+## Issue: How to install libusb
+
+Run on the Intel Edison:
+
+> $ opkg install opkg install libusb-1.0-dev
+
+Note: If you get the error `Unknown package 'libusb-1.0-dev'`, add this repo to the feeds (`vi /etc/opkg/base-feeds.conf`)
+
+    src all     http://iotdk.intel.com/repos/1.1/iotdk/all
+    src x86 http://iotdk.intel.com/repos/1.1/iotdk/x86
+    src i586    http://iotdk.intel.com/repos/1.1/iotdk/i586
+
+then run
+> opkg update  
+> opkg install libusb-1.0-dev
