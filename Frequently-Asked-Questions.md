@@ -17,6 +17,7 @@
 * [Issue: Failed to initialise Arduino board TriState](Frequently-Asked-Questions#issue-failed-to-initialise-arduino-board-tristate)
 * [Issue: ERRCONNREFUSED with Intel XDK](Frequently-Asked-Questions#issue-errconnrefused-with-intel-xdk)
 * [Issue: LCD not working](Frequently-Asked-Questions#issue-lcd-not-working-properly)
+* [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-git)
 
 ***
 
@@ -103,3 +104,7 @@ If you get ERRCONNREFUSED on Intel XDK when trying to use Intel Edison, make sur
 If you are using a LCD with the Grove Sensor Kit, make sure that the voltage setting on the shield is set to 5V
 
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/baseshield.jpg)
+
+## Issue: How to install git
+
+Please refer to: [Installing Git on Intel Edison](https://github.com/mashery/edison-guides/wiki/Installing-Git-on-Intel-Edison)
