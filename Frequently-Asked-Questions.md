@@ -18,7 +18,7 @@
 * [Issue: ERRCONNREFUSED with Intel XDK](Frequently-Asked-Questions#issue-errconnrefused-with-intel-xdk)
 * [Issue: LCD not working](Frequently-Asked-Questions#issue-lcd-not-working-properly)
 * [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-git)
-* [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-libusb)
+* [Issue: How to install libusb](Frequently-Asked-Questions#issue-how-to-install-libusb)
 
 ***
 
