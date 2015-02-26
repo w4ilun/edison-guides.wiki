@@ -19,6 +19,7 @@
 * [Issue: LCD not working](Frequently-Asked-Questions#issue-lcd-not-working-properly)
 * [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-git)
 * [Issue: How to install libusb](Frequently-Asked-Questions#issue-how-to-install-libusb)
+* [Issue: Firmware Flashing Error / Corrupted Image](Frequently-Asked-Questions#issue-firmware-flashing-error-corrupted-image)
 
 ***
 
@@ -125,3 +126,13 @@ Note: If you get the error `Unknown package 'libusb-1.0-dev'`, add this repo to 
 then run
 > opkg update  
 > opkg install libusb-1.0-dev
+
+## Issue: Firmware Flashing Error / Corrupted Image
+
+Reboot Edison leaving the serial connection opened, once you start to see the boot up message hit any key to stop autoboot, then run:
+
+> $ run do_flash
+
+In a separate terminal, go to the directory where you extracted your image (e.g. ~/Downloads/edison-image-ww05-15/ ), then run:
+
+> $ run ./flashall.sh
