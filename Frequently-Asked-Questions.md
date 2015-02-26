@@ -19,7 +19,7 @@
 * [Issue: LCD not working](Frequently-Asked-Questions#issue-lcd-not-working-properly)
 * [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-git)
 * [Issue: How to install libusb](Frequently-Asked-Questions#issue-how-to-install-libusb)
-* [Issue: Firmware Flashing Error / Corrupted Image](Frequently-Asked-Questions#issue-firmware-flashing-error-corrupted-image)
+* [Issue: Firmware Flashing Error / Corrupted Image](Frequently-Asked-Questions#issue-firmware-flashing-error--corrupted-image)
 
 ***
 
