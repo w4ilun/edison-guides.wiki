@@ -10,7 +10,7 @@ Intel Edison is a tiny computer for building compelling #inteliot hardware hacks
 
 ## Setting Up XDK
 
-Download Intel XDK IoT Edition. Once you install, register for an account and sign into XDK, you should see the following option available under the “New Projects” templates. Click the template to get started with a new Intel XDK project for IoT applications with Intel Edison.
+[Download Intel XDK IoT Edition](https://software.intel.com/en-us/html5/xdk-iot). Once you install, register for an account and sign into XDK, you should see the following option available under the “New Projects” templates. Click the template to get started with a new Intel XDK project for IoT applications with Intel Edison.
 
 ![](http://i1.wp.com/rexstjohn.com/wp-content/uploads/2014/09/Unknown.png)
 
