@@ -4,7 +4,7 @@ Intel Edison is a tiny computer for building compelling #inteliot hardware hacks
 ## Getting Started Tips:
 
 * You will need Intel Edison + some kind of mounting board which allows you to SSH into the device / serial into the device to configure Wi-Fi capability
-* This will not work on many public networks (where Wi-Fi “Isolation Mode” is enabled). If isolation mode is turned on, you will not be able to use Bonjour Browser to detect the Edison once it is on the local network and you will not be able to pair it with XDK or SSH into it!
+* This will not work on many public networks (where Wi-Fi “Isolation Mode” is enabled). If isolation mode is turned on, you will not be able to use [Bonjour Browser](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB8QFjAA&url=http%3A%2F%2Fwww.tildesoft.com%2F&ei=kD_yVIK8HOjCsASQ3oGQDw&usg=AFQjCNHHDCCDvyX5TYYllx6vos2nH-bopQ&sig2=fzUl4rpsvHm-GAIvnH3P-Q&bvm=bv.87269000,d.cWc) to detect the Edison once it is on the local network and you will not be able to pair it with XDK or SSH into it!
 * Download the Bonjour Browser, a utility for detecting Edison on the local network
 * Download and install Bloop, a tool I have written to automate many common command-line tasks with Edison
 
