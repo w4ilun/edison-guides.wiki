@@ -1,3 +1,5 @@
+I apologize in advance, these are working notes I took during a hackathon from a developer who got Edison working as an audio source via Bluetooth. Some steps may be missing.
+
 First, install pulse audio via opkg if not installed and unblock Bluetooth. Install drivers for Bluez etc. 
 
 `$ rfkill unblock bluetooth`
