@@ -7,12 +7,16 @@ First, install PulseAudio via opkg if not installed and unblock Bluetooth (see r
 Next, put your audio device into pairing mode. Then, on your Intel Edison do this:
 
 ``` bash
-bluetoothctl
+$ bluetoothctl (opens the bluetooth agent)...
 $ agent
 $ set agent KeyboardDisplay
 $ default-agent
 $ scan on
-===locate the audio controller from the list
+```
+
+Locate the audio controller from the list:
+
+``` bash
 $ pair xx:xx:xx:xx (with the audio controller you get from scan on, your Bluetooth speaker)
 $ connect xx:xx:xx:xx
 ```
@@ -21,9 +25,12 @@ On the linux terminal, now play the file
 
 ``` bash
 $ pactl list | grep -A1 SUSPENDED | grep Name (show list of devices suspended)
-==scroll through the list and find the “sink"
-==Look for thing that says “State suspended”, find the “sink” that is suspended
-$ bluez_sink.[your mac address with colons as underscores]
+```
+Scroll through the list and find the “sink." _Hint: Look for thing that says “State suspended”, find the “sink” that is suspended._
+
+It will look like this: _bluez_sink.[your mac address with colons as underscores]_
+
+``` bash
 $ pactl set-default-sink bluez_sink.[yourmacaddress]
 ```
 
