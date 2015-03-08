@@ -4,7 +4,7 @@ First, install PulseAudio via opkg if not installed and unblock Bluetooth (see r
 
 `$ rfkill unblock bluetooth`
 
-Next, put your audio device into pairing mode:
+Next, put your audio device into pairing mode. Then, on your Intel Edison do this:
 
 ``` bash
 bluetoothctl
@@ -13,7 +13,7 @@ $ set agent KeyboardDisplay
 $ default-agent
 $ scan on
 ===locate the audio controller from the list
-$ pair xx:xx:xx:xx with that audio controller
+$ pair xx:xx:xx:xx (with the audio controller you get from scan on, your Bluetooth speaker)
 $ connect xx:xx:xx:xx
 ```
 
