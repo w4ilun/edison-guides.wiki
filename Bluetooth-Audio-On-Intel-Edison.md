@@ -11,7 +11,7 @@ $ set agent KeyboardDisplay
 $ default-agent
 $ scan on
 ===locate the audio controller from the list
-$ pair 33:33:33:33:33 with that audio controller
+$ pair xx:xx:xx:xx with that audio controller
 $ connect xx:xx:xx:xx
 ```
 
