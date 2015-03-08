@@ -11,7 +11,8 @@ Now lets turn on BLE (again, quoted from Fab-Lab.eu’s guide linked above):
 
 ``` bash
 rfkill unblock bluetooth
-src/gz edison http://repo.opkg.net/edison/repo/edisonhciconfig hci0 up
+src/gz edison http://repo.opkg.net/edison/repo/edisonhciconfig 
+hci0 up
 ```
 
 ``` bash
