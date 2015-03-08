@@ -34,7 +34,6 @@ It will look like this: _bluez_sink.[your mac address with colons as underscores
 $ pactl set-default-sink bluez_sink.[yourmacaddress]
 ```
 
-Now use pulse audio (mplayer)
-Copy a wav file into Edison (probably using scp)
+Now use PulseAudio / mplayer to play your audio file. Copy a wav file into Edison (probably using scp), then play it like this:
 
 `$ “./mplayer youraudio.wav"`
