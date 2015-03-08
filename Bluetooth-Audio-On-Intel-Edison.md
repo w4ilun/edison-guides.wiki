@@ -1,6 +1,6 @@
-I apologize in advance, these are working notes I took during a hackathon from a developer who got Edison working as an audio source via Bluetooth. Some steps may be missing.
+_I apologize in advance, these are working notes I took during a hackathon from a developer who got Edison working as an audio source via Bluetooth. Some steps may be missing._
 
-First, install PulseAudio via opkg if not installed and unblock Bluetooth. Install drivers for Bluez etc. 
+First, install PulseAudio via opkg if not installed and unblock Bluetooth (see rfkill instruction below). Install drivers for Bluez etc. [There are some steps over here.](https://github.com/mashery/edison-guides/wiki/Configure-Intel-Edison-for-BLE---Bluetooth-Smart-Development)
 
 `$ rfkill unblock bluetooth`
 
