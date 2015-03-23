@@ -20,6 +20,7 @@
 * [Issue: How to install git](Frequently-Asked-Questions#issue-how-to-install-git)
 * [Issue: How to install libusb](Frequently-Asked-Questions#issue-how-to-install-libusb)
 * [Issue: Firmware Flashing Error / Corrupted Image](Frequently-Asked-Questions#issue-firmware-flashing-error--corrupted-image)
+* [Issue: Mounted Filesystem Disk Space](Frequently-Asked-Questions#issue-mounted-filesystem-disk-space)
 
 ***
 
