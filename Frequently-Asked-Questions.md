@@ -136,3 +136,13 @@ Reboot Edison leaving the serial connection opened, once you start to see the bo
 In a separate terminal, go to the directory where you extracted your image (e.g. ~/Downloads/edison-image-ww05-15/ ), then run:
 
 > $ run ./flashall.sh
+
+## Issue: Mounted Filesystem Disk Space
+
+Available Space:
+
+> $ df -h
+
+Used Space:
+
+> $ du -sh
