@@ -1,6 +1,7 @@
 ## Quick Start For Hackathons:
 
 * Step 1: Flash Edison: [Flash Edison](https://communities.intel.com/docs/DOC-23193)
+** Note: You may need Xcode installed if you are using the alternate flashing method on OS X
 * Step 2: Download and setup XDK: [Set up XDK](https://github.com/mashery/edison-guides/wiki/Setting-up-Intel-Edison---Intel-XDK) (You will need to register an account)
 * Step 2a: Follow these instructions [to get Edison online.](https://communities.intel.com/docs/DOC-23147)
 * Step 3: Clone [this repo containing](https://github.com/mashery/edison-guides/tree/master/recipies/Cylon-JS%20Sensor%20Examples) the Intel XDK sample project with [Cylon.js examples for every sensor.](https://github.com/mashery/edison-guides/wiki/Cylon.js-and-Intel-IoTDevKit-Example-Sketches) or [the project for Johnny-Five.](https://github.com/rwaldron/johnny-five/wiki/Johnny-Five-and-Intel-IoTDevKit-Example-Sketches)
