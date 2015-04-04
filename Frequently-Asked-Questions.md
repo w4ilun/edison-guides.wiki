@@ -66,7 +66,7 @@ Try restarting the XDK daemon by running `systemctl restart xdk-daemon`
 
 ## Issue: Unable to deploy code using with the Arduino IDE in Windows
 
-* Be sure to select the Virtial COM Port and **NOT** the standard COM Port in the port dropdown
+* Be sure to select the Virtual COM Port and **NOT** the standard COM Port in the port dropdown
 * If you are using a 12V adapter to power your board, be sure that your micro-USB cable is connected to **middle** USB port
 * You can follow this [step-by-step tutorial](https://www.youtube.com/watch?v=lDKM7UKUL5A) for proper setup
 
