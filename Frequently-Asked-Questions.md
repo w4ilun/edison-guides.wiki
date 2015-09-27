@@ -108,6 +108,16 @@ If you are using a LCD with the Grove Sensor Kit, make sure that the voltage set
 
 ![](https://raw.githubusercontent.com/wiki/mashery/edison-guides/images/baseshield.jpg)
 
+# If you are using a LCD and your Arduino is version 1.6.0 or above, then a bug in edison's LCD library means you need to explicitly set all the LCD pins that you are using to OUTPUT at the start of your setup() function.
+for more see: https://communities.intel.com/thread/67444
+eg:
+     pinMode(2, OUTPUT);
+     pinMode(3, OUTPUT);
+     pinMode(4, OUTPUT);
+     pinMode(5, OUTPUT);
+     pinMode(11, OUTPUT);
+     pinMode(12, OUTPUT); 
+
 ## Issue: How to install git
 
 Please refer to: [Installing Git on Intel Edison](https://github.com/mashery/edison-guides/wiki/Installing-Git-on-Intel-Edison)
